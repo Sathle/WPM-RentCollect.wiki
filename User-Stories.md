@@ -22,6 +22,8 @@ As a Property Manager, I can...
 As a Tenant, I can...(Work in progress!)
 1. log in (as Tenant) 
 2. view lease status 
-3. submit maintenance requests
+3. submit and view maintenance requests (status: PENDING, ACCEPTED, COMPLETED, DENIED (along with reason))
 4. read company rules and policy
 5. read FAQ
+6. make payments
+7. view payment history
