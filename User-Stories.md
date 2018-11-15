@@ -16,6 +16,7 @@ As a Property Manager, I can...
   -end date
   -remaining time in months?(maybe)
 7. read company rules and policy
+8. request changes or additions to existing policy (low priority)
   
 
 As a Tenant, I can...(Work in progress!)
